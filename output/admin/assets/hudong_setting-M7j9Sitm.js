@@ -1,0 +1,1 @@
+import{n as e}from"./useAppConfig-Ds06YWjS.js";var t=function(t){return new Promise(n=>{e.get(`m/activity/hudong/setting?hudongCode=${t}`).then(e=>{n(e)})})},n=function(t,n){return new Promise(r=>{e.post(`m/activity/hudong/setting?hudongCode=${t}`,n).then(e=>{r(e)})})};export{n,t};

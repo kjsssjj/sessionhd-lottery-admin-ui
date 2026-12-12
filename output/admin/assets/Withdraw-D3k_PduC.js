@@ -1,0 +1,1 @@
+import{C as e,K as t,t as n}from"./_plugin-vue_export-helper-C6ZyX-mi.js";var r={};function i(n,r){return t(),e(`div`)}var a=n(r,[[`render`,i]]);export{a as default};

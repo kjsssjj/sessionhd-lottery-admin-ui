@@ -1,0 +1,1 @@
+import{gt as e}from"./_plugin-vue_export-helper-C6ZyX-mi.js";function t(){let t=e([]),n=e([]);function r(e){e&&(n.value=e,Array.isArray(e)?t.value=[...new Set(e.map(e=>e.patternCode))]:t.value=[e.patternCode])}return{candidatePatternCodeList:t,dataList:n,dataLoaded:r}}export{t};
